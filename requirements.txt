@@ -1,0 +1,4 @@
+# DNSE VN30 MQTT template — minimal deps
+requests>=2.31.0,<3
+paho-mqtt>=1.6.1,<3
+python-dotenv>=1.0.0
